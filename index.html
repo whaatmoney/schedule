@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="qpc-build" content="11:00 AM PST">
+  <meta name="qpc-build" content="01:00 PM PST">
   <title>QPC Production Pulse — 12/12/2026</title>
   <style>
 /* ===== THEME TOKENS ===== */
@@ -668,6 +668,38 @@ const DATA = {
       "tieredMix": []
     },
     {
+      "name": "Pre-Clean",
+      "lead": "Jorge",
+      "total": 25,
+      "aging": 0,
+      "ar": 0.0,
+      "flags": {},
+      "isCustomerDep": false,
+      "isBottom": false,
+      "incoming": 19,
+      "profileMix": [],
+      "completedCount": 6,
+      "completedRatio": 24.0,
+      "tieredCount": 0,
+      "tieredMix": []
+    },
+    {
+      "name": "Cleanroom",
+      "lead": "Erick",
+      "total": 24,
+      "aging": 0,
+      "ar": 0.0,
+      "flags": {},
+      "isCustomerDep": false,
+      "isBottom": false,
+      "incoming": 23,
+      "profileMix": [],
+      "completedCount": 0,
+      "completedRatio": 0.0,
+      "tieredCount": 0,
+      "tieredMix": []
+    },
+    {
       "name": "Receiving/Inspection",
       "lead": "Luis",
       "total": 30,
@@ -696,38 +728,6 @@ const DATA = {
       "profileMix": [],
       "completedCount": 26,
       "completedRatio": 81.2,
-      "tieredCount": 0,
-      "tieredMix": []
-    },
-    {
-      "name": "Cleanroom",
-      "lead": "Erick",
-      "total": 24,
-      "aging": 0,
-      "ar": 0.0,
-      "flags": {},
-      "isCustomerDep": false,
-      "isBottom": false,
-      "incoming": 23,
-      "profileMix": [],
-      "completedCount": 0,
-      "completedRatio": 0.0,
-      "tieredCount": 0,
-      "tieredMix": []
-    },
-    {
-      "name": "Pre-Clean",
-      "lead": "Jorge",
-      "total": 25,
-      "aging": 0,
-      "ar": 0.0,
-      "flags": {},
-      "isCustomerDep": false,
-      "isBottom": false,
-      "incoming": 19,
-      "profileMix": [],
-      "completedCount": 6,
-      "completedRatio": 24.0,
       "tieredCount": 0,
       "tieredMix": []
     },
@@ -10926,6 +10926,20 @@ const GUIDANCE = {
     "otText": "OT recommended - 10 Critical jobs in Packaging.",
     "upstream": "Cleanroom: 0 aging / 24 total. Pre-Clean: 0 aging / 25 total."
   },
+  "Pre-Clean": {
+    "what": "AR 0.0% GREEN. 0 aging / 25 total. 19 upcoming. CR 24.0% - 6 finished-at-op awaiting handoff. Tiered in dept: 5 T1, 2 T2, 1 T3. Upcoming tiered: 1 T1, 2 T2, 1 T3.",
+    "action": "Start tiered upcoming wave in msBD order: 46121, 46131, 46164, 46167.",
+    "ot": "recommended",
+    "otText": "OT recommended - 8 tiered expedites on compressed windows.",
+    "upstream": "RI: 0 aging / 30 total, 0 received today, 0 upcoming."
+  },
+  "Cleanroom": {
+    "what": "AR 0.0% GREEN. 0 aging / 24 total. 23 upcoming. Tiered in dept: 4 T1, 2 T2, 2 T3. Upcoming tiered: 3 T1, 2 T2, 2 T3.",
+    "action": "Start tiered upcoming wave in msBD order: 46136, 46115, 46127, 46163, 46170, 46162, 46168.",
+    "ot": "recommended",
+    "otText": "OT recommended - 8 tiered expedites on compressed windows.",
+    "upstream": "Pre-Clean: 0 aging / 25 total, 19 upcoming feeding in."
+  },
   "Receiving/Inspection": {
     "what": "AR 0.0% GREEN. 0 aging / 30 total. Tiered in dept: 3 T1, 1 T2, 1 T3.",
     "action": "Classify and route the tiered jobs sitting in RI (Anthony/Taylor on physical attributes).",
@@ -10939,20 +10953,6 @@ const GUIDANCE = {
     "ot": "recommended",
     "otText": "OT recommended - 15 tiered expedites on compressed windows.",
     "upstream": "Packaging: 10 aging / 50 total, 36 upcoming."
-  },
-  "Cleanroom": {
-    "what": "AR 0.0% GREEN. 0 aging / 24 total. 23 upcoming. Tiered in dept: 4 T1, 2 T2, 2 T3. Upcoming tiered: 3 T1, 2 T2, 2 T3.",
-    "action": "Start tiered upcoming wave in msBD order: 46136, 46115, 46127, 46163, 46170, 46162, 46168.",
-    "ot": "recommended",
-    "otText": "OT recommended - 8 tiered expedites on compressed windows.",
-    "upstream": "Pre-Clean: 0 aging / 25 total, 19 upcoming feeding in."
-  },
-  "Pre-Clean": {
-    "what": "AR 0.0% GREEN. 0 aging / 25 total. 19 upcoming. CR 24.0% - 6 finished-at-op awaiting handoff. Tiered in dept: 5 T1, 2 T2, 1 T3. Upcoming tiered: 1 T1, 2 T2, 1 T3.",
-    "action": "Start tiered upcoming wave in msBD order: 46121, 46131, 46164, 46167.",
-    "ot": "recommended",
-    "otText": "OT recommended - 8 tiered expedites on compressed windows.",
-    "upstream": "RI: 0 aging / 30 total, 0 received today, 0 upcoming."
   },
   "Lab Testing": {
     "what": "AR 0.0% GREEN. 0 aging / 3 total.",
@@ -10985,9 +10985,9 @@ const GUIDANCE = {
 };
 
 // ─── GENERATED TIME ───
-const GENERATED_TIME = "11:00 AM PST";
+const GENERATED_TIME = "01:00 PM PST";
 const TRENDS = {
- "generatedAt": "2026-12-12T11:00",
+ "generatedAt": "2026-12-12T13:00",
  "realProgressCutoff": "2026-12-12T11:55",
  "hero": "Aging pressure is steady \u2014 19 aging in house vs ~23 typical. This week the floor let 94 jobs go stale (norm ~148) and picked aging jobs back up in a median 9h (norm 15h).",
  "pulse": {
@@ -11519,7 +11519,7 @@ const TRENDS = {
    ],
    "trend": "improving",
    "sentence": "out of GREEN 5 of last 10 days, worst 20% 12/12 \u00b7 aging picked up in ~16h \u00b7 improving",
-   "respH": 15.6,
+   "respH": 16.0,
    "custClock": false,
    "small": false
   },
@@ -13456,10 +13456,10 @@ const TRENDS = {
   "goal": 98,
   "received": 198,
   "recMonth": "Dec",
-  "staleAfter": 1797108300000,
-  "lastSuccessLabel": "Dec 12, 9:15 AM",
+  "staleAfter": 1797115500000,
+  "lastSuccessLabel": "Dec 12, 11:15 AM",
   "lastStatus": "SUCCESS",
-  "lastAttemptLabel": "Dec 12, 9:15 AM",
+  "lastAttemptLabel": "Dec 12, 11:15 AM",
   "lastError": ""
  },
  "customers": {
@@ -17367,12 +17367,6 @@ const TRENDS = {
  ],
  "arPulse": [
   {
-   "t": "2026-11-07T11:00",
-   "ar": 25.8,
-   "aging": 63,
-   "inHouse": 244
-  },
-  {
    "t": "2026-11-07T13:00",
    "ar": 25.4,
    "aging": 62,
@@ -18844,6 +18838,12 @@ const TRENDS = {
   },
   {
    "t": "2026-12-12T11:00",
+   "ar": 10.7,
+   "aging": 19,
+   "inHouse": 178
+  },
+  {
+   "t": "2026-12-12T13:00",
    "ar": 10.7,
    "aging": 19,
    "inHouse": 178
