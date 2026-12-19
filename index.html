@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="qpc-build" content="05:00 AM PST">
+  <meta name="qpc-build" content="07:00 AM PST">
   <title>QPC Production Pulse — 12/19/2026</title>
   <style>
 /* ===== THEME TOKENS ===== */
@@ -588,7 +588,7 @@ const DATA = {
       "Past Due": 8,
       "Tight": 1
     },
-    "upcomingCount": 106,
+    "upcomingCount": 105,
     "expediteCount": 0,
     "expediteTierCount": 0,
     "expediteTierDistribution": [],
@@ -627,8 +627,8 @@ const DATA = {
         "count": 1
       }
     ],
-    "completedCount": 50,
-    "completedRatio": 24.6
+    "completedCount": 49,
+    "completedRatio": 24.1
   },
   "departments": [
     {
@@ -699,38 +699,6 @@ const DATA = {
       "tieredMix": []
     },
     {
-      "name": "Receiving/Inspection",
-      "lead": "Luis",
-      "total": 14,
-      "aging": 0,
-      "ar": 0.0,
-      "flags": {},
-      "isCustomerDep": false,
-      "isBottom": false,
-      "incoming": 0,
-      "profileMix": [],
-      "completedCount": 0,
-      "completedRatio": 0.0,
-      "tieredCount": 0,
-      "tieredMix": []
-    },
-    {
-      "name": "Pre-Clean",
-      "lead": "Jorge",
-      "total": 30,
-      "aging": 0,
-      "ar": 0.0,
-      "flags": {},
-      "isCustomerDep": false,
-      "isBottom": false,
-      "incoming": 24,
-      "profileMix": [],
-      "completedCount": 13,
-      "completedRatio": 43.3,
-      "tieredCount": 0,
-      "tieredMix": []
-    },
-    {
       "name": "Shipping",
       "lead": "Luis",
       "total": 40,
@@ -747,11 +715,43 @@ const DATA = {
       "tieredMix": []
     },
     {
+      "name": "Pre-Clean",
+      "lead": "Jorge",
+      "total": 29,
+      "aging": 0,
+      "ar": 0.0,
+      "flags": {},
+      "isCustomerDep": false,
+      "isBottom": false,
+      "incoming": 23,
+      "profileMix": [],
+      "completedCount": 12,
+      "completedRatio": 41.4,
+      "tieredCount": 0,
+      "tieredMix": []
+    },
+    {
+      "name": "Receiving/Inspection",
+      "lead": "Luis",
+      "total": 14,
+      "aging": 0,
+      "ar": 0.0,
+      "flags": {},
+      "isCustomerDep": false,
+      "isBottom": false,
+      "incoming": 0,
+      "profileMix": [],
+      "completedCount": 0,
+      "completedRatio": 0.0,
+      "tieredCount": 0,
+      "tieredMix": []
+    },
+    {
       "name": "Lab Testing",
       "lead": "Nica",
-      "total": 22,
+      "total": 23,
       "aging": 3,
-      "ar": 13.6,
+      "ar": 13.0,
       "flags": {
         "Tight": 1,
         "Critical": 2
@@ -2250,7 +2250,7 @@ const DATA = {
         "wo": "46296",
         "customer": "ULA",
         "profile": "Low Qty",
-        "dept": "Pre-Clean",
+        "dept": "Lab Testing",
         "scheduledDue": "Feb 22",
         "forecastDate": "Feb 22",
         "delta": "On time",
@@ -2262,7 +2262,7 @@ const DATA = {
           "profileBurn": 0.25,
           "indicators": [
             {
-              "label": "Black-tier dept ahead (Cleanroom)",
+              "label": "Black-tier dept ahead",
               "val": null,
               "active": false
             },
@@ -7458,16 +7458,6 @@ const DATA = {
       "profile": "High Qty"
     },
     {
-      "wo": "46296",
-      "dept": "Pre-Clean",
-      "dueDate": "02/22",
-      "msDate": "12/18",
-      "msBD": -1,
-      "dueBD": 45,
-      "priority": "T1 Expedite",
-      "profile": "Low Qty"
-    },
-    {
       "wo": "46299",
       "dept": "Cleanroom",
       "dueDate": "12/22",
@@ -11674,8 +11664,8 @@ const DATA = {
     {
       "wo": "46296",
       "customer": "ULA",
-      "dept": "Pre-Clean",
-      "locationDept": "Pre-Clean",
+      "dept": "Lab Testing",
+      "locationDept": "Lab Testing",
       "profile": "Low Qty",
       "priority": "T1 Expedite",
       "expediteTier": null,
@@ -11686,8 +11676,8 @@ const DATA = {
       "rescheduled": true,
       "isAging": false,
       "agingFlag": null,
-      "isCompleted": true,
-      "progress": "03 - Complete"
+      "isCompleted": false,
+      "progress": "00 - On Floor"
     },
     {
       "wo": "46297",
@@ -12804,16 +12794,6 @@ const DATA = {
       "dueBD": 14
     },
     {
-      "wo": "46296",
-      "customer": "ULA",
-      "dept": "Pre-Clean",
-      "locationDept": "Pre-Clean",
-      "profile": "Low Qty",
-      "priority": "T1 Expedite",
-      "dueDate": "02/22",
-      "dueBD": 45
-    },
-    {
       "wo": "46305",
       "customer": "MINDRUM PRECISION, INC",
       "dept": "Pre-Clean",
@@ -12863,28 +12843,14 @@ const GUIDANCE = {
     "action": "Escalate / notify customer: 46059, 46200, 46201. Clear today (dueBD<=0): 46072, 46086, 46255, 46297. Burn down before they tip: 46080, 46095, 46098, 46099, 46101, 46108, 46109, 46113, 46128, 46129. Start tiered upcoming wave in msBD order: 46121, 46127, 46111, 46174, 46202, 46244, 46208, 46277.",
     "ot": "recommended",
     "otText": "OT recommended - 14 Critical jobs in Packaging.",
-    "upstream": "Cleanroom: 5 aging / 38 total. Pre-Clean: 0 aging / 30 total."
+    "upstream": "Cleanroom: 5 aging / 38 total. Pre-Clean: 0 aging / 29 total."
   },
   "Cleanroom": {
     "what": "AR 13.2% YELLOW. 5 aging / 38 total. Flags: 5 Critical. 5 Critical: 46134 DARMARK CORPORATION (Standard, msBD=-1 dueBD=12); 46191 PRISM AEROSPACE SUN VALLEY (Low Qty, msBD=-1 dueBD=12); 46213 AMETEK (Low Qty, msBD=-1 dueBD=12); 46218 AERO COMPONENT ENGINEERING (Standard, msBD=-2 dueBD=1, burned); 46295 KAP MANUFACTURING (Low Qty, msBD=-1 dueBD=0). 1 burned reschedule(s). 33 upcoming. Tiered in dept: 4 T1, 2 T2, 1 T3. Upcoming tiered: 2 T1, 2 T2, 1 T3.",
     "action": "Clear today (dueBD<=0): 46295. Burn down before they tip: 46134, 46191, 46213, 46218. Start tiered upcoming wave in msBD order: 44901-RW, 46299, 46300, 46268, 46275.",
     "ot": "recommended",
     "otText": "OT recommended - 5 Critical jobs in Cleanroom.",
-    "upstream": "Pre-Clean: 0 aging / 30 total, 24 upcoming feeding in."
-  },
-  "Receiving/Inspection": {
-    "what": "AR 0.0% GREEN. 0 aging / 14 total. Tiered in dept: 1 T1.",
-    "action": "Classify and route the tiered jobs sitting in RI (Anthony/Taylor on physical attributes).",
-    "ot": "not needed",
-    "otText": "OT not needed - fewer than 5 Critical and remainder has runway.",
-    "upstream": null
-  },
-  "Pre-Clean": {
-    "what": "AR 0.0% GREEN. 0 aging / 30 total. 24 upcoming. CR 43.3% - 13 finished-at-op awaiting handoff. Tiered in dept: 6 T1, 2 T2, 1 T3. Upcoming tiered: 2 T1, 1 T2, 1 T3.",
-    "action": "Start tiered upcoming wave in msBD order: 46269, 46296, 46305, 46313.",
-    "ot": "recommended",
-    "otText": "OT recommended - 9 tiered expedites on compressed windows.",
-    "upstream": "RI: 0 aging / 14 total, 0 received today, 0 upcoming."
+    "upstream": "Pre-Clean: 0 aging / 29 total, 23 upcoming feeding in."
   },
   "Shipping": {
     "what": "AR 0.0% GREEN. 0 aging / 40 total. 24 upcoming. CR 85.0% - 34 finished-at-op awaiting handoff. Tiered in dept: 11 T1, 3 T2. Upcoming tiered: 6 T1, 2 T2.",
@@ -12893,11 +12859,25 @@ const GUIDANCE = {
     "otText": "OT recommended - 14 tiered expedites on compressed windows.",
     "upstream": "Packaging: 17 aging / 44 total, 25 upcoming."
   },
+  "Pre-Clean": {
+    "what": "AR 0.0% GREEN. 0 aging / 29 total. 23 upcoming. CR 41.4% - 12 finished-at-op awaiting handoff. Tiered in dept: 5 T1, 2 T2, 1 T3. Upcoming tiered: 1 T1, 1 T2, 1 T3.",
+    "action": "Start tiered upcoming wave in msBD order: 46269, 46305, 46313.",
+    "ot": "recommended",
+    "otText": "OT recommended - 8 tiered expedites on compressed windows.",
+    "upstream": "RI: 0 aging / 14 total, 0 received today, 0 upcoming."
+  },
+  "Receiving/Inspection": {
+    "what": "AR 0.0% GREEN. 0 aging / 14 total. Tiered in dept: 1 T1.",
+    "action": "Classify and route the tiered jobs sitting in RI (Anthony/Taylor on physical attributes).",
+    "ot": "not needed",
+    "otText": "OT not needed - fewer than 5 Critical and remainder has runway.",
+    "upstream": null
+  },
   "Lab Testing": {
-    "what": "AR 13.6% YELLOW. 3 aging / 22 total. Flags: 1 Tight, 2 Critical. 2 Critical: 46224 ADVANCED TECHNOLOGY (Large Parts, msBD=1 dueBD=1); 46241 BLACKWAVE (Standard, msBD=1 dueBD=1). 1 burned reschedule(s). Tiered in dept: 7 T1, 3 T2.",
+    "what": "AR 13.0% YELLOW. 3 aging / 23 total. Flags: 1 Tight, 2 Critical. 2 Critical: 46224 ADVANCED TECHNOLOGY (Large Parts, msBD=1 dueBD=1); 46241 BLACKWAVE (Standard, msBD=1 dueBD=1). 1 burned reschedule(s). Tiered in dept: 8 T1, 3 T2.",
     "action": "Burn down before they tip: 46224, 46241.",
     "ot": "recommended",
-    "otText": "OT recommended - 10 tiered expedites on compressed windows.",
+    "otText": "OT recommended - 11 tiered expedites on compressed windows.",
     "upstream": null
   },
   "Assembly": {
@@ -12924,16 +12904,16 @@ const GUIDANCE = {
 };
 
 // ─── GENERATED TIME ───
-const GENERATED_TIME = "05:00 AM PST";
+const GENERATED_TIME = "07:00 AM PST";
 const TRENDS = {
- "generatedAt": "2026-12-19T05:00",
- "realProgressCutoff": "2026-12-19T05:28",
- "hero": "Aging pressure is building \u2014 34 aging in house vs ~19 typical. This week the floor let 140 jobs go stale (norm ~121) and picked aging jobs back up in a median 9h (norm 10h).",
+ "generatedAt": "2026-12-19T07:00",
+ "realProgressCutoff": "2026-12-19T07:09",
+ "hero": "Aging pressure is building \u2014 34 aging in house vs ~19 typical. This week the floor let 125 jobs go stale (norm ~121) and picked aging jobs back up in a median 9h (norm 10h).",
  "pulse": {
   "agingToday": 34,
   "agingNorm": 19.0,
   "agingVerdict": "WORSE",
-  "staleThisWeek": 140,
+  "staleThisWeek": 125,
   "staleNorm": 121,
   "staleVerdict": "NORMAL",
   "respThisWeekH": 8.8,
@@ -13457,8 +13437,8 @@ const TRENDS = {
     }
    ],
    "trend": "worsening",
-   "sentence": "out of GREEN 9 of last 10 days, worst 39% 12/19 \u00b7 aging picked up in ~16h \u00b7 worsening",
-   "respH": 16.2,
+   "sentence": "out of GREEN 9 of last 10 days, worst 39% 12/19 \u00b7 aging picked up in ~14h \u00b7 worsening",
+   "respH": 14.5,
    "custClock": false,
    "small": false
   },
@@ -13713,7 +13693,7 @@ const TRENDS = {
     },
     {
      "d": "2026-12-19",
-     "ar": 13.6
+     "ar": 13.0
     }
    ],
    "trend": "improving",
@@ -14818,7 +14798,7 @@ const TRENDS = {
   "46183": 3,
   "46182": 3,
   "46153": 3,
-  "46191": 3,
+  "46191": 2,
   "46201": 3,
   "46166": 2,
   "46097": 2,
@@ -14860,7 +14840,7 @@ const TRENDS = {
   "46266": 1,
   "46089": 1,
   "46080": 1,
-  "46255": 3,
+  "46255": 2,
   "46274": 1,
   "46278": 2,
   "46108": 1,
@@ -14871,19 +14851,19 @@ const TRENDS = {
   "46087": 1,
   "46322": 1,
   "46194": 1,
-  "46134": 2,
-  "46213": 2,
-  "46235": 2,
-  "46236": 2,
-  "46234": 2,
-  "46206": 2,
-  "46237": 3,
-  "46101": 2,
-  "46295": 2,
-  "46241": 2,
-  "46129": 2,
-  "46128": 2,
-  "46297": 2
+  "46134": 1,
+  "46213": 1,
+  "46235": 1,
+  "46236": 1,
+  "46234": 1,
+  "46206": 1,
+  "46237": 2,
+  "46101": 1,
+  "46295": 1,
+  "46241": 1,
+  "46129": 1,
+  "46128": 1,
+  "46297": 1
  },
  "reschedCatalog": {
   "45959": {
@@ -15794,7 +15774,7 @@ const TRENDS = {
   "staleAfter": 1797619500000,
   "lastSuccessLabel": "Dec 18, 7:15 AM",
   "lastStatus": "FAILED",
-  "lastAttemptLabel": "Dec 18, 5:15 PM",
+  "lastAttemptLabel": "Dec 19, 5:15 AM",
   "lastError": "extract_data hard gate: GATE FAILURE: Duplicate Work Orders in All-WO: 46023"
  },
  "customers": {
@@ -19458,7 +19438,7 @@ const TRENDS = {
    "otdPct": 92.4,
    "shipped": 288,
    "received": 315,
-   "marks": 339,
+   "marks": 324,
    "recovHrs": 7.5,
    "avgAr": 9.0,
    "peakAr": 16.7,
@@ -19915,12 +19895,6 @@ const TRENDS = {
   }
  ],
  "arPulse": [
-  {
-   "t": "2026-11-14T05:00",
-   "ar": 21.6,
-   "aging": 51,
-   "inHouse": 236
-  },
   {
    "t": "2026-11-14T07:00",
    "ar": 20.8,
@@ -21357,6 +21331,12 @@ const TRENDS = {
   },
   {
    "t": "2026-12-19T05:00",
+   "ar": 16.7,
+   "aging": 34,
+   "inHouse": 203
+  },
+  {
+   "t": "2026-12-19T07:00",
    "ar": 16.7,
    "aging": 34,
    "inHouse": 203
